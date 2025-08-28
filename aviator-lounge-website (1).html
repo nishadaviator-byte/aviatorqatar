@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>The Aviator Lounge</title>
+<style>
+  :root{
+    --bg:#060606; /* near black */
+    --panel:#0f0f0f;
+    --silver:#cfcfcf;
+    --muted:#9a9a9a;
+    --accent:#bfbfbf;
+    --glass: rgba(255,255,255,0.03);
+  }
+  html,body{height:100%;margin:0;}
+  body{
+    font-family: "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg,var(--bg), #070707);
+    color:var(--silver);
+    -webkit-font-smoothing:antialiased;
+    padding:32px;
+  }
+  .wrap{max-width:1100px;margin:0 auto;}
+  header{ text-align:center;margin-bottom:22px; }
+  .logo-placeholder{width:120px;height:120px;border-radius:14px;margin:0 auto 12px;background:linear-gradient(180deg,#0b0b0b,#111);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.04); }
+  .logo-placeholder span{font-size:28px;color:var(--muted);}
+  h1.site-title{
+    margin:0;
+    font-size:40px;
+    letter-spacing:1px;
+    color:var(--silver);
+    text-shadow: 0 8px 28px rgba(0,0,0,0.9), 0 2px 0 rgba(0,0,0,0.8);
+    font-weight:700;
+  }
+  .subtitle-line{color:var(--muted);margin-top:6px;font-size:14px;}
+  /* accordion */
+  .accordion{margin-top:28px;}
+  .card{
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid rgba(255,255,255,0.04);
+    border-radius:12px;
+    margin-bottom:14px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,0.7);
+  }
+  .card > .card-header{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:18px 20px;
+    cursor:pointer;
+  }
+  .card-header .title{
+    font-size:20px;
+    color:var(--silver);
+    font-weight:600;
+  }
+  .card-header .arrow{margin-left:auto;opacity:.9;transition:transform .22s ease;}
+  .card.open .card-header .arrow{transform:rotate(90deg);}
+  .card-body{padding:0 20px 18px 20px;display:none;}
+  .section-sub{
+    margin-top:12px;
+    border-radius:10px;
+    overflow:hidden;
+  }
+  .sub-row{display:flex;align-items:center;gap:12px;padding:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.02);cursor:pointer;border-radius:8px;margin-top:10px;}
+  .sub-row .s-title{font-size:16px;color:var(--accent);font-weight:600;}
+  .sub-row .s-arrow{margin-left:auto;transition:transform .22s ease;}
+  .sub-row.open{background:rgba(255,255,255,0.02);}
+  .sub-details{display:none;padding:12px 12px 0 12px;margin-top:8px;color:var(--muted);line-height:1.6;border-left:3px solid rgba(191,191,191,0.06);}
+  .img-placeholder{height:140px;border-radius:8px;margin-top:12px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;border:1px dashed rgba(255,255,255,0.03);color:var(--muted);}
+  /* responsive */
+  @media(max-width:720px){
+    h1.site-title{font-size:28px;}
+    .card-header{padding:14px;}
+    .card-body{padding:0 14px 14px 14px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo-placeholder">
+
+
+<img src="C:\Users\nish5\OneDrive\Desktop\Images\logo.jpg" 
+     alt="Business class" 
+     width="500" 
+     height="281">
+
+
+<span></span></div>
+      <h1 class="site-title">The Aviator Lounge</h1>
+      <div class="subtitle-line">If you have right atitude you will reach the altitude</div>
+    </header>
+
+    <main class="accordion" id="accordion">
+
+     <!-- 1: Introduction -->
+<article class="card" id="card-intro">
+  <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+    <div class="title">INTRODUCTION</div>
+    <div class="arrow">▶</div>
+  </div>
+  <div class="card-body">
+    <div class="section-sub">
+      <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+        <div class="s-title">
+          <p>
+            Welcome to The Aviator Lounge – Where Aviation Comes to Life! At The Aviator Lounge, we bring the thrill of flight to the ground, offering an unmatched aviation experience for both enthusiasts and professionals. Whether you're a seasoned pilot, an aspiring aviator, or someone looking for a unique and unforgettable adventure, our state-of-the-art flight simulation center has something for everyone.
+          </p>
+        </div>
+        <div class="s-arrow">▶</div>
+      </div>
+      <div class="sub-details">
+        <!-- Google Drive Image -->
+        <img src="https://drive.google.com/uc?export=view&id=YOUR_INTRO_IMAGE_ID"
+             alt="Introduction Image"
+             width="1200"
+             height="900">
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 2: Professional Flight Simulators -->
+<article class="card" id="card-sims">
+  <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+    <div class="title">OUR FLAGSHIP FLIGHT SIMULATORS</div>
+    <div class="arrow">▶</div>
+  </div>
+  <div class="card-body">
+    
+    <!-- Boeing 737 -->
+    <div class="section-sub">
+      <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+        <div class="s-title">Boeing 737 Flight Simulator</div>
+        <div class="s-arrow">▶</div>
+      </div>
+      <div class="sub-details">
+        <section>
+          <h2>Boeing 737-800 Next Generation Cockpit Simulator</h2>
+          <p>
+            Take the captain’s seat in our <strong>Boeing 737-800 NG full-scale cockpit simulator</strong>. 
+            Built to replicate the exact look and feel of a real 737, this simulator offers a fully immersive flying experience.
+          </p>
+          <ul>
+            <li>Authentic cockpit with every switch, dial, and display in working order</li>
+            <li>High-fidelity flight dynamics and real-world navigation systems</li>
+            <li>Panoramic visuals for a true-to-life flying environment</li>
+            <li>Suitable for beginners, aviation enthusiasts, and professionals</li>
+          </ul>
+          <p>
+            Whether you’re flying a short domestic route or a long international journey, this simulator makes you feel like a real airline pilot in command.
+          </p>
+        </section>
+        
+        <!-- Boeing 737 Image -->          
+        <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\767-800 ng.jpg" 
+     alt="Business class" 
+     width="625" 
+     height="351.6"></div>
+    </div>
+
+    <!-- Airbus A320 -->
+    <div class="section-sub">
+      <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+        <div class="s-title">Airbus A320 Simulator</div>
+        <div class="s-arrow">▶</div>
+      </div>
+      <div class="sub-details">
+        <section>
+          <h2>Airbus A320 FNPT II Flight Simulator</h2>
+          <p>
+            Step into the world of modern aviation with our <strong>Airbus A320 Flight Navigation &amp; Procedures Trainer (FNPT II)</strong>. 
+            This simulator is an exact replica of the A320 cockpit, equipped with all the real controls, displays, and systems you’d find in an actual aircraft.
+          </p>
+          <ul>
+            <li>Fully functional flight deck with dual pilot seats</li>
+            <li>Realistic flight controls, overhead panels, and avionics</li>
+            <li>Used for pilot training, yet accessible for aviation enthusiasts</li>
+            <li>Experience takeoff, cruise, and landing just like an airline captain</li>
+          </ul>
+          <p>
+            Designed for <strong>entertainment, learning, and discovery</strong>, this simulator gives anyone—from first-timers to experienced sim pilots—the thrill of commanding one of the world’s most popular airliners.
+          </p>
+        </section>
+        
+        <!-- Airbus A320 Image -->
+        <img src="C:\Users\nish5\OneDrive\Desktop\Images\320.jpg" 
+     alt="Business class" 
+     width="640" 
+     height="360"></div>
+      </div>
+
+    </div>
+
+  </div>
+</article>
+
+      <!-- 3: FACILITY -->
+      <article class="card" id="card-facility">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">FACILITY</div>
+          <div class="arrow">▶</div>
+        </div>
+
+
+<div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">The Aviator Logbook</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <ul>At The Aviator Lounge, every flight you take is recorded in your personal Aviator Logbook.  it captures essential details including date, duration, sector, and total flight hours, ensuring your aviation journey is documented with precision. The logbook is updated after every flight you complete on our simulators, making it a cherished record of your progress. Best of all, it comes free with any Boarding Pass purchase and is also a complimentary reward when you achieve the prestigious Aviator Silver Pilot Ranking. Please note, this logbook is exclusively for Aviator Lounge simulation purposes only and holds no validity outside the Lounge or in real-world aviation.
+              
+              <img src="C:\Users\nish5\OneDrive\Desktop\Images\IMG_6087.jpeg" 
+     alt="Business class" 
+     width="600" 
+     height="800"> 
+
+
+             <img src="C:\Users\nish5\OneDrive\Desktop\Images\IMG_6088.jpeg" 
+     alt="Business class" 
+     width="600" 
+     height="800">
+             
+<img src="C:\Users\nish5\OneDrive\Desktop\Images\IMG_6089.jpeg" 
+     alt="Business class" 
+     width="600" 
+     height="800">
+</div>
+
+
+           
+
+
+
+<div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Tailored Packages for Every Aviator</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <ul>
+                At The Aviator Lounge, we offer a wide range of flight simulation experiences designed for every level of aviator. From beginner-friendly discovery flights to advanced gate-to-gate Captain packages with full checklists and random failures, every session is guided by our professional instructors. Guests can also earn Pilot Skill Ratings and receive official certificates as they log hours, making each flight both fun and rewarding. To elevate the experience, our exclusive Boarding Pass Memberships (Silver, Gold, Platinum, Elite) provide members with discounts on simulators, priority bookings, complimentary upgrades, and VIP privileges. Whether you’re here for fun, training, or to build your aviation journey, our simulators offer an authentic cockpit adventure like no other.
+              </ul>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Beyond Flight – An Exclusive Lounge Experience</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <p>The Aviator Lounge is more than just flying—it’s about living the aviation lifestyle. Our aviation-themed bar and fine dining lounge blend luxury and comfort with a unique atmosphere inspired by world-class airlines. Guests can enjoy a curated selection of freshly brewed coffees, signature mocktails, and hand-crafted beverages, along with an international menu of gourmet cuisine, fine dining entrées, and indulgent desserts. With First Class, Business Class, and Economy Class dining categories, the lounge offers something for every guest. The stylish aviation décor, professional cabin crew–inspired service, and relaxing ambience make it the perfect destination not only for aviation lovers, but also for families, friends, and corporate events..</p>
+            </div>
+
+          </div>
+        </div>
+      </article>
+
+      <!-- 4: TERMS AND COND -->
+      <article class="card" id="card-terms">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">TERMS AND CONDITIONS</div>
+          <div class="arrow">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="section-sub">
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">General Terms</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ol>
+                <li><strong>Eligibility:</strong> Customers must be at least 8 years of age or 1 meter in height to participate in simulator experiences. Minors must be accompanied by an adult or guardian.</li>
+                <li><strong>Reservation Policy:</strong> All sessions must be booked in advance through our website, by phone, or in person. We recommend booking at least 24 hours in advance to secure your desired time.</li>
+                <li><strong>Simulator Availability:</strong> All simulator experiences are subject to availability. We will make every effort to accommodate your preferred time slot, but availability cannot be guaranteed without prior booking.</li>
+                <li><strong>Duration of Experience:</strong> Each simulator session duration is specified in the package details. Please arrive 15 minutes before your scheduled session to complete necessary formalities.</li>
+                <li><strong>Simulator Usage:</strong> The simulators are to be used solely for flight simulation. Any misuse or inappropriate behavior will result in termination of the session without a refund.</li>
+              </ol>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Payment Terms</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ol>
+                <li><strong>Pricing:</strong> Prices for simulator experiences are outlined in the available packages. Rates are subject to change without prior notice, though prices for confirmed bookings will be honored.</li>
+                <li><strong>Payment Methods:</strong> Payments can be made via credit card, debit card, or other accepted methods.</li>
+                <li><strong>Deposit & Full Payment:</strong> Full payment is required before entering the simulator. For corporate/group bookings, a deposit may be required.</li>
+                <li><strong>Rescheduling:</strong> Notify us at least 24 hours in advance to reschedule; subject to availability.</li>
+              </ol>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Simulator Experience Terms</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ol>
+                <li><strong>Safety:</strong> Staff will provide safety briefings. Participants must follow all safety guidelines.</li>
+                <li><strong>Health & Fitness:</strong> Participants should be in good physical and mental health. The  Projections may cause discomfort to some individuals.</li>
+                <li><strong>Simulator Control:</strong> The Aviator Lounge is not a professional training facility. Simulators are for entertainment and personal enjoyment; staff will guide participants.</li>
+              </ol>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Liability & Responsibility</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ol>
+                <li><strong>Liability:</strong> The Aviator Lounge is not liable for injury, loss, or damage to personal property during the simulator experience.</li>
+                <li><strong>Damage to Equipment:</strong> Customers are responsible for damage caused by negligence. Charges will apply for replacement/repair.</li>
+              </ol>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Privacy & Data Protection</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ol>
+                <li><strong>Customer Data:</strong> Booking implies consent to collect/process personal data as per our privacy policy.</li>
+                <li><strong>Photography & Videography:</strong> By participating, you consent to use of photos/videos for marketing unless you opt out.</li>
+              </ol>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Photography & Videography Policy</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <p>The Aviator Lounge prohibits cockpit photography to protect simulator integrity. We offer exclusive photo & video services to capture your moments with any of our Packages, 
+            </div>
+
+          </div>
+        </div>
+      </article>
+
+    
+
+
+
+
+  <!-- 5: BOARDING PASS-<P><P>  -->
+      <article class="card" id="card-boarding">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">BOARDING PASS- (Aviator Membership Programme)</div>
+          <div class="arrow">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">About </div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <p>Boarding Pass is The Aviator Lounge’s official membership programme. Membership must be used by the registered person only. All Boarding Pass members receive a free cockpit Tour Worth QAR 50 (family included).</p>Join Our community(Whatsapp and Discord) to explore unlimited aviation Entertainment.
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Business Class</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ul>
+ <li>10% Discount on Food and Beverages</li>
+
+                <li>20% Discount on all flight simulation experiences</li>
+                <li>Free Personalised LogBook</li>
+                <li>Priority Booking</li>
+                <li>Exclusive Members-Only Events</li>
+                <li>Preffered for Beiginner aviation Enthusiasts and Kids</li>
+                <li><strong>Membership Fee:</strong> QAR 200 / year</li>
+
+            <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\Businessclass.jpeg" 
+     alt="Business class" 
+     width="1000" 
+     height="300"></div> <hr> <hr>
+
+              <div>  <img src="C:\Users\nish5\OneDrive\Desktop\Images\Buisiness boarding front.jpeg" 
+     alt="Business class" 
+     width="1000" 
+     height="300"></div>
+
+
+              </ul>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">First Class</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ul>
+                <li>30% Discount on all flight simulation experiences</li>
+                <li>30% Discount on food & beverages</li>
+                <li>Priority Booking + Express Check-in</li>
+                <li>Complimentary Simulator Upgrade (1×/year)</li>
+                <li><strong>Membership Fee:</strong> QAR 500 / year</li>
+
+             <div>                 <img src="C:\Users\nish5\OneDrive\Desktop\Images\First boarding front.jpeg" 
+     alt="Business class" 
+     width="1000" 
+     height="300"></div> <hr> <hr>
+
+              <div>  <img src="C:\Users\nish5\OneDrive\Desktop\Images\First Boarding Back.jpeg" 
+     alt="Business class" 
+     width="1000" 
+     height="300"></div>
+
+
+
+
+              </ul>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Platinum Class</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <ul>
+                <li>40% Discount on simulators </li>
+                <li>40% Discount on food & beverages</li>
+                <li>VIP Priority Booking + Concierge Service</li>
+<li>Personalised Training on Flight Simulators</li>
+                <li>Complimentary Simulator Upgrade (2×/year)</li>
+                <li><strong>Membership Fee:</strong> QAR 1000 / year</li>
+
+
+<div>                 <img src="C:\Users\nish5\OneDrive\Desktop\Images\Platium Boarding Front.jpeg"
+     alt="Business class" 
+     width="1000" 
+     height="300"></div> <hr> <hr>
+
+              <div>  <img src="C:\Users\nish5\OneDrive\Desktop\Images\Platinum Boarding Back.jpeg" 
+     alt="Business class" 
+     width="1000" 
+     height="300"></div>
+
+
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </article>
+
+     
+   
+
+
+
+
+ <!-- 7: Virtual Rankings -->
+      <article class="card" id="card-sims">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">VIRTUAL RANKING</div>
+          <div class="arrow">▶</div>
+        </div>
+       
+
+<div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false"><div class="s-title">Overview</div><div class="s-arrow">▶</div></div>
+            <div class="sub-details">
+              <p>At The Aviator Lounge, every flight experience takes you one step closer to aviation greatness, We values that! With every flight Hour, you’ll earn Aviator Virtual Rankings. As you earn more Rankings, you unlock new ranks, titles, and rewards. Higher ranks grant exclusive perks, discounts, and VIP privileges at The Aviator Lounge. The more you fly, the higher you soar in the ranking system!</p><br>
+              <div class="img-placeholder">Add image here</div>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Aviator Silver Pilot </div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <p><strong> Aviator Silver Pilot</strong> –  You will be Ranked as a Aviator Silver Pilot when you finish 03 Hours Flight time with The Aviator Lounge.
+ <p> Silver Pilot – 3 Hours<p>
+
+Complimentary: 🎟 Personalized Aviator Logbook (start recording your flights)<p>
+
+Recognition: Official Silver Pilot Certificate<p>
+
+Lounge Benefit: 1 free beverage (coffee/Beverage) </p><br>
+              
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\SilverPilot.jpg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Aviator Gold Pilot</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> Aviator Gold Pilot</strong> –  You will be Ranked as a Aviator Gold Pilot when you finish 05 Hours Flight time with The Aviator Lounge.</p>Silver Pilot – 5 Hours
+
+<br>Complimentary: ✈️ Aviator Keychain or Badge<br>
+
+Recognition: Gold Pilot Certificate + Gold Stamp in Logbook<br>
+
+Lounge Benefit: Priority booking for simulator sessions + Complimentary Coffee/Beverage <br>
+               <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\goldpilot.jpg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+            </div>
+
+
+<div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Aviator Platinum Pilot</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> Aviator Platinum Pilot</strong> –  You will be Ranked as a Aviator Platinum Pilot when you finish 10 Hours Flight time with The Aviator Lounge.</p> <br>Gold Pilot – 10 Hours<br>
+
+Complimentary: 🍹 1 Complimentary Simulator Upgrade for 30 Minutes<br>
+
+Recognition: Platinum Pilot Certificate + Gold Stamp in Logbook<br>
+
+Lounge Benefit: 10% Discount on Food & Beverages<br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\Platinum.jpg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+            </div>
+
+<div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Aviator Diamond Pilot</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> Aviator Diamond Pilot</strong> –  You will be Ranked as a Aviator Diamond Pilot when you finish 25 Hours Flight time with The Aviator Lounge.</p><br>Diamond Pilot – 15 Hours
+
+Complimentary: Free Simulator Upgrade 01 Hour <br> Aviation-Themed Gift <br>
+
+Recognition: Diamond Certificate + Diamond Logbook Stamp<br>
+
+Lounge Benefit: 20% Discount on Simulators <br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\Diamond.jpg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+            </div>
+
+
+<div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Aviator Elite Pilot</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> Aviator Elite Pilot</strong> –  You will be Ranked as a Aviator Elite Pilot when you finish 50 Hours Flight time with The Aviator Lounge.</p>
+<br>Elite Pilot – 50 Hours<br>
+
+Complimentary:Platinum Class Boarding Pass<br>  Premium Aviator Gift<br>
+
+Recognition: Elite Pilot Certificate + Elite Logbook Mark
+<br>
+Lounge Benefit: 40% Discount on Lounge & Simulator + Invitation to Exclusive Aviator Events<br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\elite.jpg"
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+            </div>
+
+          </div>
+        </div>
+      </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 8:BOEING 737 FLIGHT SIMULATOR  -->
+      <article class="card" id="card-sims">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">BOEING 737 FLIGHT SIMULATOR (Packages)</div>
+          <div class="arrow">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">COCKPIT TOUR-      QAR 50 </div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <p><strong> COCKPIT TOUR </strong> –  
+
+
+Guided by our instructor, explore the Boeing 737-800 NG Cockpit with a walkthrough of key controls and features. Dress up in pilot jackets & caps, sit in the Captain’s seat, you are permitted to have photos or videos to take home unforgettable memories. </p><br>
+              <div class="img-placeholder">Add image here</div>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">DISCOVERY PACKAGE – 30 mins | QAR 199</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> DISCOVERY PACKAGE</strong> –<br> * 10-minute pre-flight briefing
+
+* Short circuit flight around any airport in the world<br>
+
+* Guided by our instructor<br>
+
+* Access to pilot jacket & cap for photos<br>
+
+* Certificate of Completion included<br>
+
+* Ideal first-time flying experience<br>
+ <br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+
+              <div class="s-title">AVIATOR'S PACKAGE – 60 min | QAR 349 </div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong>  Aviator Package </strong> –<br> 
+
+
+* 10-minute pre-flight briefing<br>* 
+
+Short flight from one airport to another (no flight planning)<br>* 
+
+Guided by our instructor<br>* 
+
+Operated with a short checklist<br>* 
+
+Access to pilot jacket & cap for photos<br>* 
+
+Certificate of Completion included </p><br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+            </div>
+            
+            
+            
+            
+            
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+            
+                          <div class="s-title">AVIATOR'S DUO  PACKAGE – 60 min | QAR 499 </div>
+                                        <div class="s-arrow">▶</div>
+                                      </div>
+                                      <div class="sub-details">
+                                         <p><strong>  Aviator's Duo Package </strong> –<br> 
+                          
+                          <br>*Access to Captains and First Officer seats<br>*
+                          * pre-flight briefing<br>* 
+                          
+                          Multi Crew Operation
+                        <br>* Couple Flying
+                    <br>* 
+                          
+                          Guidedance by our instructor<br>* 
+                          
+                          Flight Plans available.<br>* 
+                          
+                          Access to pilot jacket & cap for photos<br>* 
+                          
+                          Certificate of Completion included </p><br>
+                                        <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+                          
+            </div>
+            
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">CAPTAIN'S PACKAGE – 90 min | QAR 499</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> Captains Package</strong> – * 10-minute pre-flight briefing <br>* 
+
+Full gate-to-gate flight: flight planning, pushback, taxi, takeoff, cruise, approach, landing, and taxi back<br>* 
+
+Guided by our instructor with random failures & challenges<br>* 
+
+Operated with a complete flight checklist<br>* 
+
+Access to pilot jacket & cap for photos<br>* 
+
+Certificate of Completion included.<br>
+ <br>
+             <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+            </div>
+</div>
+      
+        </div>
+      </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 8:AIRBUS A320 FLIGHT SIMULATOR  -->
+      <article class="card" id="card-sims">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">AIRBUS A320 FLIGHT SIMULATOR (Packages)</div>
+          <div class="arrow">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">COCKPIT TOUR-      QAR 50 </div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <p><strong> COCKPIT TOUR </strong> –  
+
+
+Guided by our instructor, explore the Airbus A320 cockpit with a walkthrough of key controls and features. Dress up in pilot jackets & caps, sit in the Captain’s seat, and enjoy capturing moents to take home unforgettable memories. </p><br>
+              <div class="img-placeholder">Add image here</div>
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">DISCOVERY PACKAGE – 30 mins | QAR 199</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> DISCOVERY PACKAGE</strong> –<br> * 10-minute pre-flight briefing
+
+* Short circuit flight around any airport in the world<br>
+
+* Guided by our instructor<br>
+
+* Access to pilot jacket & cap for photos<br>
+
+* Certificate of Completion included<br>
+
+* Ideal first-time flying experience<br>
+ <br>
+             <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+
+              <div class="s-title">AVIATOR PACKAGE – 60 min | QAR 349 </div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong>  Aviator Package </strong> –<br> 
+
+
+* 10-minute pre-flight briefing<br>* 
+
+Short flight from one airport to another (Pre-Planned Flight)<br>* 
+
+Guided by our instructor<br>* 
+
+Operated with a short checklist<br>* 
+
+Access to pilot jacket & cap for photos<br>* 
+
+Certificate of Completion included <br>
+ <br>
+             <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+
+              <div class="s-title">AVIATOR'S DUO  PACKAGE – 60 min | QAR 499 </div>
+                            <div class="s-arrow">▶</div>
+                          </div>
+                          <div class="sub-details">
+                             <p><strong>  Aviator's Duo Package </strong> –<br> 
+              
+              <br>*Access to Captains and First Officer seats<br>*
+              * pre-flight briefing<br>* 
+              
+              Multi Crew Operation
+            <br>* Couple Flying
+        <br>* 
+              
+              Guidedance by our instructor<br>* 
+              
+              Flight Plans available.<br>* 
+              
+              Access to pilot jacket & cap for photos<br>* 
+              
+              Certificate of Completion included </p><br>
+                           <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+              
+              
+              
+              
+              
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">CAPTAIN'S PACKAGE –  90 min | QAR 499</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> Captains Package</strong> – * 10-minute pre-flight briefing <br>* 
+
+Full gate-to-gate flight: flight planning, pushback, taxi, takeoff, cruise, approach, landing, and taxi back<br>* 
+
+Guided by our instructor with random failures & challenges<br>* 
+
+Operated with a complete flight checklist<br>* 
+
+Access to pilot jacket & cap for photos<br>* 
+
+Certificate of Completion included.<br>
+ <br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\certificate.jpeg" 
+     alt="Business class" 
+     width="625" 
+     height="442"></div>
+
+            </div>
+</div>
+      
+        </div>
+      </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 8:Specialised   -->
+      <article class="card" id="card-sims">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">VIRTUAL COURSES</div>
+          <div class="arrow">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Virtual Pilot course  </div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <p><strong> –  
+Virtual Flight Simulation Course – Airbus A320 & Boeing 737 <p>QAR 2999</p>
+<section>
+  <h1>
+  <p>Entertainment and knowledge-focused flight simulation for aviation enthusiasts, simulator hobbyists, and curious learners.</p>
+
+  <h2>Course Overview</h2>
+  <ul>
+    <li>Total Duration: 10 hours (flexible sessions)</li>
+    <li>Aircraft: Airbus A320 & Boeing 737-800</li>
+    <li>Hands-on simulator practice with instructor guidance</li>
+  </ul>
+
+  <h2>Learning Experience</h2>
+  <ul>
+    <li>Cockpit controls & aircraft systems walkthrough</li>
+    <li>Navigation, communication, and safety systems</li>
+    <li>Basic flight planning & real-world weather (METAR)</li>
+    <li>Simulator sessions with live guidance</li>
+  </ul>
+
+  <h2>Course Structure</h2>
+  <h3>I. Introduction</h3>
+  <ul>
+    <li>Overview of A320 & B737 models and cockpit layout</li>
+    <li>Control surfaces & flight fundamentals</li>
+    <li>Primary and secondary flight controls</li>
+    <li>METAR interpretation for real-world weather</li>
+  </ul>
+
+  <h3>II. Taxi, Takeoff & Climb</h3>
+  <ul>
+    <li>Ground operations and taxi procedures</li>
+    <li>Runway alignment and takeoff clearance protocols</li>
+    <li>Professional takeoff and climb techniques</li>
+    <li>Altitude management using HSEL & LVL CHANGE</li>
+  </ul>
+
+  <h3>III. Enroute Operations</h3>
+  <ul>
+    <li>Real-world flight management & navigation</li>
+    <li>Autopilot and automation handling</li>
+    <li>Fuel management and cruise planning</li>
+  </ul>
+
+  <h3>IV. Descent, Approach & Landing</h3>
+  <ul>
+    <li>Arrival preparation and descent configuration</li>
+    <li>ILS approach & landing execution</li>
+    <li>Stabilized landing techniques</li>
+  </ul>
+
+  <h3>V. Simulator Session – Hands-On Flight</h3>
+  <ul>
+    <li>Take control of the Airbus A320 or Boeing 737-800</li>
+    <li>Practice takeoffs, cruising, approaches, and landings</li>
+    <li>Receive real-time instructor feedback</li>
+  </ul>
+
+  <h2>Completion Benefits</h2>
+  <ul>
+    <li>Personalized Aviator Logbook to record hours & ratings</li>
+    <li>Platinum Pilot rank in The Aviator Lounge</li>
+    <li>Earn Rankings and rewards</li>
+  </ul>
+
+  <p><strong>Goal:</strong> Gain insight into flying commercial aircraft while having fun.</p>
+</section>
+
+. </p><br>
+              <div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\IMG_6087.jpeg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+
+<!-- Vertical line -->
+<div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\IMG_6088.jpeg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+<!-- Vertical line -->
+
+<div>              <img src="C:\Users\nish5\OneDrive\Desktop\Images\IMG_6089.jpeg" 
+     alt="Business class" 
+     width="350" 
+     height="480"></div>
+
+
+            </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">KIDS CAMP</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p><strong> KIDS Camp</strong> –<br> <br<section>
+                 <h1>🛩️ Kids Aviation Camp at The Aviator Lounge</h1>
+                 <p>A fun and educational camp experience designed for young aviation enthusiasts. Available during vacation and winter breaks, the camp blends learning with exciting hands-on activities.</p>
+               
+                 <h2>Camp Highlights</h2>
+                 <ul>
+                   <li>Vacation & Winter Camps with flexible schedules</li>
+                   <li>Engaging sessions tailored for kids of all ages</li>
+                   <li>Safe and interactive environment with supervision</li>
+                 </ul>
+               
+                 <h2>Activities</h2>
+                 <ul>
+                   <li>Interactive <strong>cockpit tours</strong> of commercial aircraft simulators</li>
+                   <li>Introduction to aviation basics (controls, instruments, flight fundamentals)</li>
+                   <li>Fun and educational <strong>aviation games & challenges</strong></li>
+                   <li>Creative workshops & extracurricular activities</li>
+                   <li>Group team-building activities inspired by aviation</li>
+                 </ul>
+               
+                 <h2>Special Experiences</h2>
+                 <ul>
+                   <li>📸 Chance to capture<strong>photoshoot in pilot uniforms and cockpit setting</li>
+                   <li>🍽️ Delicious <strong>food & beverages</strong> included during sessions</li>
+                   <li>Memorable keepsakes and certificates for all participants</li>
+                 </ul>
+               
+                 <h2>Goal of the Camp</h2>
+                 <p>To spark curiosity, inspire confidence, and introduce children to the exciting world of aviation while ensuring they have fun, make friends, and create lasting memories.</p>
+               </section>
+               
+ <br>
+              <div class="img-placeholder">Add image here</div>
+            </div>
+
+
+
+        </div>
+      </article>
+
+
+
+
+
+
+
+
+<!-- 8:community-->
+      <article class="card" id="card-sims">
+        <div class="card-header" tabindex="0" role="button" aria-expanded="false">
+          <div class="title">ABOUT US</div>
+          <div class="arrow">▶</div>
+        </div>
+        <div class="card-body">
+          <div class="section-sub">
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Q-Wings</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+              <p> <section>
+                <h2>Q-WINGS – The Aviator Lounge Community</h2>
+                <p>
+                  Join the Ultimate Aviation Enthusiasts’ Hub!<br>
+                  Welcome to Q-WINGS, the official community of The Aviator Lounge, where flight simulation, aviation passion, and camaraderie come together! 
+                  Whether you're a flight sim enthusiast, a real-world pilot, or someone who simply loves aviation, our community Channels on 
+                  <strong>Discord</strong> and <strong>WhatsApp</strong> provides an engaging space to connect, learn, and enjoy the world of virtual flying.
+                </p>
+              
+                <p><strong>What Q-WINGS Offers:</strong></p>
+                <ul>
+                  <li>Exclusive Access to The Aviator Lounge Packages & Updates – Get first-hand information on our simulator experiences, special offers, and membership benefits.</li>
+                  <li>Daily Aviation News & Updates – Stay up to date with the latest happenings in the aviation industry, flight sim world, and real-world aviation.</li>
+                  <li>Simulator Setups & Technical Discussions – Share and explore flight sim hardware, cockpit setups, and troubleshooting tips for an immersive experience.</li>
+                  <li>Missions & Friendly Flying – Take part in exciting flight challenges, group flights, and simulator missions with fellow aviation enthusiasts.</li>
+                  <li>Briefings & Intercom – Engage in pre-flight briefings, live ATC-style coordination, and in-depth discussions to enhance your flying skills.</li>
+                  <li>Ratings List & Rewards – Progress through different aviation ratings, loug your flights, and earn exclusive rewards through our personalized logbook system.</li>
+                  <li>Boarding Pass Membership Integration – As a Boarding Pass member, you’ll unlock exclusive perks within Q-WINGS, including premium simulator sessions, special event invitations, priority bookings, and more!</li>
+                </ul>
+              
+                <p><strong>Why Join Q-WINGS?</strong></p>
+                <ul>
+                  <li>Connect with Like-Minded Aviators – Be part of a thriving community that shares your passion.</li>
+                  <li>Learn & Improve – Get tips, tutorials, and real-time discussions to sharpen your piloting skills.</li>
+                  <li>Experience Aviation Like Never Before – Engage in simulator challenges, live events, and interactive briefings.</li>
+                  <li>Earn & Progress – Track your achievements, gain ratings, and earn rewards.</li>
+                </ul>
+              
+                <p>
+                  Come Fly With Us!<br>
+                  Join Q-WINGS today and take your flight simulation experience to new heights!
+                </p>
+              </section><br>
+                          </div>
+
+            <div class="sub-row" tabindex="0" role="button" aria-expanded="false">
+              <div class="s-title">Why Us</div>
+              <div class="s-arrow">▶</div>
+            </div>
+            <div class="sub-details">
+               <p<section>
+                 <h2>Why Choose The Aviator Lounge?</h2>
+                 <p>
+                   We are the Biggest Flight Simulation Experience Center on the Continent
+                 </p>
+                 <p>
+                   Our Instructors are Well Experienced, Real life Aviators, Trained for the Flight Simulators and Customer Service to make your Experience Unforgettable
+                 </p>
+                 <p>
+                   Cutting-Edge Flight Simulators – Designed to deliver the most authentic flying experience.
+                 </p>
+                 <p>
+                   Easy Access website Booking System, If you are looking to Gift Someone We will Provide Personalised Boarding Pass And Passport as Gift Vouchers to make them Surprise.
+                 </p>
+                 <p>
+                   Customizable Packages – Catering to all experience levels and interests.
+                 </p>
+                 <p>
+                   Aviation-Themed Lounge & Dining – Enjoy gourmet meals and premium beverages in a unique setting.
+                 </p>
+                 <p>
+                   Unforgettable Experiences – Perfect for individuals, groups, corporate events, and celebrations.
+                 </p>
+                 <p>
+                   Come onboard The Aviator Lounge and embark on a journey where adventure meets luxury!
+                 </p>
+               </section>
+                   
+                   
+                                             </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+ </main>
+
+   
+
+
+
+ <footer style="text-align:center;color:var(--muted);margin-top:26px;font-size:13px;">
+      © The Aviator Lounge — Designed for aviator lounge.
+    </footer>
+  </div>
+
+<script>
+// Accessibility & accordion behavior
+document.querySelectorAll('.card').forEach(card => {
+  const header = card.querySelector('.card-header');
+  const body = card.querySelector('.card-body');
+  header.addEventListener('click', () => {
+    const open = card.classList.toggle('open');
+    body.style.display = open ? 'block' : 'none';
+    header.setAttribute('aria-expanded', open);
+  });
+  header.addEventListener('keydown', (e) => { if(e.key === 'Enter' || e.key === ' ') header.click(); });
+  // Subsections
+  card.querySelectorAll('.sub-row').forEach(sub => {
+    const arrow = sub.querySelector('.s-arrow');
+    const details = sub.nextElementSibling;
+    sub.addEventListener('click', () => {
+      const isOpen = sub.classList.toggle('open');
+      details.style.display = isOpen ? 'block' : 'none';
+      sub.setAttribute('aria-expanded', isOpen);
+      if(arrow) arrow.style.transform = isOpen ? 'rotate(90deg)' : 'rotate(0deg)';
+    });
+    sub.addEventListener('keydown', (e) => { if(e.key === 'Enter' || e.key === ' ') sub.click(); });
+  });
+});
+</script>
+</body>
+</html>
